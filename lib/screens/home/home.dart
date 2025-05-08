@@ -22,6 +22,12 @@ class _HomeScreenState extends State<HomeScreen> {
           children: <Widget>[
             const Text('You have pushed the button this many times:'),
             Text('todo', style: Theme.of(context).textTheme.headlineMedium),
+            ElevatedButton(
+              onPressed: () {
+                Navigator.pushNamed(context, '/pipelines');
+              },
+              child: const Text('Pipelines'),
+            ),
           ],
         ),
       ),
