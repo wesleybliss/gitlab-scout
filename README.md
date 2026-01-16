@@ -1,6 +1,8 @@
-# myapp
+# GitLab Scout
 
-A new Flutter project.
+Simple mobile app to view multiple GitLab pipelines in one combined view.
+
+## WIP
 
 ## Getting Started
 
